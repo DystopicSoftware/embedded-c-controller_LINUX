@@ -1,0 +1,9 @@
+# Archivos compilados y objetos
+*.o
+ctl64
+ctl32
+
+# Archivos de editor o sistema operativo (opcional pero bueno)
+.vscode/
+*.swp
+*~
